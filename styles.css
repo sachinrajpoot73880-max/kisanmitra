@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial;
+}
+body {
+    background-color: #f0f2ff;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+h1{
+    color: #2b2d6e;
+    font-size: 38px;
+    margin: 5px;
+}
+p{
+    color: #666;
+}
+.controls {
+    background-color: white;
+    display: inline-block;
+    padding: 15px 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+input{
+    font-size: 18px;
+    padding: 8px;
+    width: 120px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+button {
+    font-size: 18px;
+    padding: 8px;
+    width: 200px;
+    background: #4a4ee6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+button:hover {
+    background: #2b2d6e;
+}
+#result {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+table{
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0,1);
+    border-collapse: collapse;
+    width: 240px;
+}
+table th {
+    background: #4a4ee6;
+    color: white;
+    padding: 12px;
+    font-size: 17px;
+}
+table td {
+    padding: 8px;
+    font-size: 14px;
+}
+.week td {
+    background: #eef0ff;
+    font-weight: bold;
+    color: #4a4ee6;
+    font-size: 12px;
+}
+.today{
+    background: #ff4757 !important;
+    color: white !important;
+    border-radius: 50%;
+    font-weight: bold;
+}
+.sunday{
+    color: #ff4757;
+}
