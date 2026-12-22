@@ -8,4 +8,4 @@ Saal daalo aur poora 12 mahine ka calendar dekh lo.
 ### Tech Used
 HTML, CSS, JavaScript
 ### Kaise Chalaye?
-`calendar.html` ko brower me kholo.
+Live Demo:https://sachinrajpoot73880-max.github.io/my-calendar/
