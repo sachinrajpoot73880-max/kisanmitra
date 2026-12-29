@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KISANMITRA - Aaj Ka Mandi Bhav</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="top">
+        <h1>🌾KISANMITRA</h1>
+        <P>Kisan ka apna AI Dost | Aaj Ka Mandi Bhav</P>
+    </div>
+    <div class="date" id="dataBox">🗓️ Aaj Ki Date Loading...</div>
+    <select id="mandi" onchange="changeMandi()">
+        <option value="khaga">Khaga Mandi</option>
+        <option value="fatehpur">Fatehpur Mandi</option>
+        <option value="kanpur">Kanpur Mandi</option>
+    </select>
+    <div id="list"></div>
+    <div class="card">
+        <h3>🌦️ Aaj Ka Mausam - Fatehpur</h3>
+        <div class="row"><span>Temperature</span><b>22°C</b></div>
+        <div class="row"><span>Baarish</span><b>10% Chance</b></div>
+        <div class="row"><span>Hawa</span><b>12 km/h</b></div>
+        <p style="margin-top: 10px;color: #2e7d32;font-weight: bold;">Salah: Aaj khaad daalne ke liye sahi din hai, baarish nahi hogi.</p>
+    </div>
+    <div class="card">
+        <h3>🧮 Khaad Calculator</h3>
+        <p style="margin: 10px 0;">Fasal Chunein:</p>
+        <select id="crop">
+            <option value="gehun">Gehun</option>
+            <option value="dhaan">Dhaan</option>
+            <option value="sarso">Sarso</option>
+        </select>
+        <p style="margin: 10px 0;">Kitne Acre?</p>
+        <input id="acre" type="number" value="1" style="width: 100%;padding: 12px;border-radius: 10px;border: 2px solid #2e7d32;font-size: 16px;">
+        <button onclick="calcKhaad()" style="width: 100%;padding: 13px;margin-top: 12px;background: #2e7d32;color: #fff;border: none;border-radius: 10px;font-size: 16px;font-weight: bold;">Calculate Karo</button>
+        <p id="khaadResult" style="margin-top: 12px;line-height: 1.7;font-weight: bold;"></p>
+    </div>
+    <div class="salah">
+        <h3>🤖AI Salah - Aaj Beche Ya Ruke?</h3>
+        <p id="salahText"></p>
+    </div>
+    <a class="btn" href="https://agmarknet.gov.in" target="_blank"> Sarkari Rate Verify Kaarein - Agmarknet</a>
+    <div class="footer">Made by Sachin Rajpoot | Fatehpur, UP<br>Rate roz subah update karein</div>
+    <script src="script.js"></script>
+</body>
+</html>
