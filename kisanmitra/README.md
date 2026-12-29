@@ -17,6 +17,6 @@ Ab kisan ko mandi bhav ke liye kahi bhatakna nahi padega.
 - Fasal Rog Pehchan (Photo se)
 
 ## 🚀 Live Demo
-Link yahan aayega GitHub Pages se
+Live Demo: https://sachinrajpoot73880-max.github.io/kisanmitra/
 
 **Made by Sachin Rajpoot | Fatehpur, UP**
