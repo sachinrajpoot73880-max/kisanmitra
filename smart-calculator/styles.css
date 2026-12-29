@@ -1,0 +1,111 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.calculator {
+    background: none;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 30px;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 60px);
+    gap: 10px;
+}
+
+button {
+    height: 50px;
+    font-size: 20px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+button.active {
+    background: #4c8bf5;
+    color: white;
+}
+
+.history-box {
+    background: #f0f0f0;
+    border-radius: 10px;
+    padding: 8px;
+    margin-bottom: 8px;
+    max-height: 100px;
+    overflow-y: auto;
+    text-align: right;
+    font-size: 14px;
+}
+
+.history-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.history-head button {
+    border: none;
+    background: #ff5c5c;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.history-item {
+    padding: 2px 0;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.history-item:hover {
+    background: #e0e0e0;
+}
+
+.steps-box {
+    background: #e8f5e9;
+    border: 1px solid #a5d6a7;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 8px 0;
+    text-align: left;
+    font-size: 14px;
+    min-height: 40px;
+}
+
+.steps-box b {
+    color: #2e7d32;
+}
+
+#stepsList div {
+    padding: 2px 0;
+    border-bottom: 1px dashed #ccc;
+}
+.main {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+}
+#stepBox {
+    width: 420px;
+    max-height: 600px;
+    overflow-y: auto; 
+}
+@media(max-width: 800px){
+    .main{flex-direction: column;}
+    #stepBox{width: 100%;}
+}

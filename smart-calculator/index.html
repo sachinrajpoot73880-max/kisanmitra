@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="main">
+    <div class="calculator">
+        <div class="history-box">
+            <div class="history-head">
+                <span>History</span>
+                <button onclick="clearHistory()">Clear</button>
+            </div>
+            <div id="historyList"></div>
+        </div>
+        <input type="text" id="display" readonly placeholder="0">
+        <div class="buttons">
+            <button onclick="applyFunc('sin')" id="sin-btn">sin</button>
+            <button onclick="applyFunc('cos')" id="cos-btn">cos</button>
+            <button onclick="applyFunc('tan')" id="tan-btn">tan</button>
+            <button onclick="setMode('RAD')" id="rad-btn">rad</button>
+            <button onclick="setMode('DEG')" id="deg-btn" class="active">deg</button>
+
+            <button onclick="applyFunc('log')" id="log-btn">log</button>
+            <button onclick="applyFunc('In')" id="In-btn">In</button>
+            <button onclick="addValue('(')">(</button>
+            <button onclick="addValue(')')">)</button>
+            <button onclick="toggleInv()" id="inv-btn">inv</button>
+
+            <button onclick="addValue('!')">!</button>
+            <button onclick="clearAll()">AC</button>
+            <button onclick="addValue('%')">%</button>
+            <button onclick="deleteOne()">DEL</button>
+            <button onclick="addValue('/')">/</button>
+
+            <button onclick="addValue('^')">^</button>
+            <button onclick="addValue('7')">7</button>
+            <button onclick="addValue('8')">8</button>
+            <button onclick="addValue('9')">9</button>
+            <button onclick="addValue('x')">x</button>
+
+            <button onclick="applyFunc('sqrt')">√</button>
+            <button onclick="addValue('4')">4</button>
+            <button onclick="addValue('5')">5</button>
+            <button onclick="addValue('6')">6</button>
+            <button onclick="addValue('-')">-</button>
+
+            <button onclick="addValue('π')">π</button>
+            <button onclick="addValue('1')">1</button>
+            <button onclick="addValue('2')">2</button>
+            <button onclick="addValue('3')">3</button>
+            <button onclick="addValue('+')">+</button>
+
+            <button onclick="addValue('e')">e</button>
+            <button onclick="addValue('00')">00</button>
+            <button onclick="addValue('0')">0</button>
+            <button onclick="addValue('.')">.</button>
+            <button onclick="calculate()">=</button>
+        </div>
+    </div>
+    <div class="steps-box" id="stepBox">
+            <b>Steps👇</b>
+            <div id="stepsList">Yaha steps dikhenge...</div>
+        </div>
+    </div>    
+    <script src="script.js"></script>
+</body>
+
+</html>
