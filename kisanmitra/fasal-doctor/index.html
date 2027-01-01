@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fasal Doctor - KISANMITRA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="box">
+        <div style="text-align:center; margin-bottom:10px;">
+            <button onclick="bhashaBadlo('hi')" id="btnHi" style="background:#2e7d32; color:white;">🌾 हिंदी</button>
+            <button onclick="bhashaBadlo('en')" id="btnEn" style="background:#ccc;">🇬🇧 English</button>
+        </div>
+        <h1 id="title">🌾Fasal Doctor</h1>
+        <p id="subtitle">Photo daalo, bimari ja, ilaaj paao</p>
+        <label id="IbICrop">Fasal Chunein *</label>
+        <select id="crop">
+            <option value="gehun">Gehun</option>
+            <option value="dhaan">Dhaan</option>
+            <option value="sarso">Sarso</option>
+            <option value="aalu">Aalu</option>
+            <option value="makka">Makka</option>
+        </select>
+        <label id="IbIPhoto">Fasal ki Photo</label>
+        <input type="file" id="photo" accept="image/*" onchange="photoKaRangCheck()">
+        <img id="preview" style="display:none;">
+        <p id="photoMsg" style="color:#2e7d32; font-weight:bold;"></p>
+        <label id="IbISymptom">Kya Dikkat Dikhi?*</label>
+        <select id="symptom">
+            <option value="peela">Patti Peeli Pad Rahi Hai</option>
+            <option value="daag">Patti Par Daag / Dhabbe</option>
+            <option value="keeda">Keeda / Kida Laga Hai</option>
+            <option value="sukh">Paudha Sukh Raha Hai</option>
+            <option value="chhota">Paudha Badh Nahi Raha</option>
+        </select>
+        <button type="button" id="btnBol" onclick="sunoAwaz()"
+            style="background: #ff9800;color: white; padding: 12px; border: none;border-radius: 8px;width: 100%; font-size: 16px; margin-bottom: 10px;">🎙️
+            Bol ke Batao</button>
+        <div style="margin-top:8px;">
+            <!-- Pehle tha: onclick="sawalPuchho('samadhan kya hai')" - YE GALAT THA -->
+            <button id="btnSamadhan" onclick="sawalPuchho('samadhan')">💡 Samadhan Kya Hai?</button>
+            <button id="btnMatra" onclick="sawalPuchho('matra')">⚖️ Matra Kitni?</button>
+            <button id="btnKab" onclick="sawalPuchho('kab')">📅 Kab Thik Hoga?</button>
+        </div>
+        <p id="sunaHua" style="text-align:center; color:#555;"></p>
+        <div id="chatBox" style="text-align:left; margin-top:10px; background:#fff; padding:10px; border-radius:10px;">
+        </div>
+        <button id="btnCheck" onclick="checkFasal()">🔍 Bimari Check Karo</button>
+        <div id="result" style="display:none;">
+            <h2 id="disease"></h2>
+            <p><b id="IbIWajah">Wajah:</b><span id="reason"></span></p>
+            <p><b id="IbIDawa">Ilaaj / Dawa:</b><span id="dawa"></span></p>
+            <p><b id="IbIMatra">Kitni Matra:</b><span id="matra"></span></p>
+            <p><b id="IbITime">Kitni Din Me Thik:</b><span id="time"></span></p>
+            <p id="note" class="note">⚠️ Zyada bimari lage to apne paas ke Krishi Kendra me photo dikha kar salah lein.</p>
+        </div>
+        <a href="../../index.html">⬅️ Wapas Home Pe</a>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
